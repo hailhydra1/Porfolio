@@ -8,6 +8,8 @@ import hopsky from "../assets/projects/hopsky.png"
 import drawit from "../assets/projects/drawit.png"
 import discord from "../assets/projects/discord.png"
 import jandrishti from "../assets/projects/jandrishti.jpeg"
+import corpgraph from "../assets/projects/corpgraph.png"
+import llmgateway from "../assets/projects/llmgateway.png"
 
 const Projects = () => {
   return (
@@ -21,6 +23,24 @@ const Projects = () => {
           Here are a few projects I've worked on recently.
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
+        <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={corpgraph}
+              isBlog={false}
+              title="CorpGraph"
+              description="Ask questions about a UK company's history and get answers cited to the exact filing page. It answers from Companies House registers when it can, otherwise picks the right filing, uses page triage and OCR (Docling) to read only the relevant pages, and verifies every quote in code. Also shows ownership chains as a graph. Built with FastAPI, React, TypeScript and React Flow."
+              ghLink="https://github.com/hailhydra1/CorpGraph"
+            />
+          </Col>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={llmgateway}
+              isBlog={false}
+              title="LLM Gateway"
+              description="An OpenAI-compatible gateway between your apps and LLM providers (Groq, Google Gemini). Supports model aliases, automatic fallback with a circuit breaker, a semantic cache, per-key rate limits enforced in Redis, request logging in Postgres, and a React playground and dashboard to try failover and cache hits."
+              ghLink="https://github.com/hailhydra1/LLM-Gateway"
+            />
+          </Col>
         <Col md={4} className="project-card">
             <ProjectCard
               imgPath={jandrishti}
