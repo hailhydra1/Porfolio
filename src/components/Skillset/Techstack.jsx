@@ -1,66 +1,43 @@
 import React from "react";
 import { Col, Row } from "react-bootstrap";
+import { DiPython, DiJava, DiNodejs, DiMysql } from "react-icons/di";
 import {
-  DiJavascript1,
-  DiReact,
-  DiNodejs,
-  DiGit,
-  DiMysql,
-} from "react-icons/di";
-import {
-  SiMaterialui,
-  SiRedux,
-  SiMongodb,
-  SiHtml5,
+  SiCplusplus,
+  SiFastapi,
+  SiSpringboot,
   SiExpress,
+  SiApachekafka,
+  SiRedis,
+  SiMongodb,
+  SiAmazondynamodb,
 } from "react-icons/si";
+
+const skills = [
+  { Icon: DiPython, label: "Python" },
+  { Icon: DiJava, label: "Java" },
+  { Icon: SiCplusplus, label: "C++" },
+  { Icon: SiFastapi, label: "FastAPI" },
+  { Icon: SiSpringboot, label: "Spring Boot" },
+  { Icon: DiNodejs, label: "Nodejs" },
+  { Icon: SiExpress, label: "Express" },
+  { Icon: SiApachekafka, label: "Kafka" },
+  { Icon: SiRedis, label: "Redis" },
+  { Icon: DiMysql, label: "MySQL" },
+  { Icon: SiMongodb, label: "MongoDB" },
+  { Icon: SiAmazondynamodb, label: "DynamoDB" },
+];
 
 const Techstack = () => {
   return (
     <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiHtml5 />
-        <h6>Html  </h6>
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <DiJavascript1 />
-        <h6>Javascript</h6>
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <DiNodejs />
-        <h6>Nodejs</h6>
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiExpress />
-        <h6>Nodejs</h6>
-      </Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <DiReact />
-        <h6>React</h6>
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiRedux />
-        <h6>Redux</h6>
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiMongodb />
-        <h6>MongoDB</h6>
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <DiMysql/>
-        <h6>SQL</h6>
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiMaterialui />
-        <h6>MaterialUI</h6>
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <DiGit />
-        <h6>Git</h6>
-      </Col>
+      {skills.map(({ Icon, label }) => (
+        <Col xs={4} md={2} className="tech-icons" key={label}>
+          <Icon />
+          <h6>{label}</h6>
+        </Col>
+      ))}
     </Row>
   );
-}
+};
 
 export default Techstack;

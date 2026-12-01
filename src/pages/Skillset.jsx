@@ -4,6 +4,7 @@ import { Container } from "react-bootstrap";
 import Particle from '../components/Particle'
 import Techstack from "../components/Skillset/Techstack";
 import Toolstack from "../components/Skillset/Toolstack";
+import AIstack from "../components/Skillset/AIstack";
 import Github from "../components/Skillset/Github";
 
 const Skillset = () => {
@@ -18,7 +19,12 @@ const Skillset = () => {
         <Techstack />
 
         <h1 className="project-heading">
-          <strong className="yellow">Tools</strong> I use
+          <strong className="yellow">AI / LLM</strong> Stack
+        </h1>
+        <AIstack />
+
+        <h1 className="project-heading">
+          Cloud &amp; <strong className="yellow">DevOps</strong>
         </h1>
         <Toolstack />
 

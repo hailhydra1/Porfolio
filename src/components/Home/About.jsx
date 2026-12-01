@@ -24,41 +24,33 @@ const About = () => {
                  and I'm from <span className="yellow"> Mumbai, India.</span>
                 <br />
                 <br />
-                A third year student pursuing graduate Bachelor's degree in Computer Science and Engineering.
+                I'm a <b className="yellow">Software Engineer</b> at
+                <b className="yellow"> ION Group</b>, where I build production
+                <b className="yellow"> LLM systems</b> and
+                <b className="yellow"> AWS backends</b>. I hold a B.Tech in Computer
+                Engineering (Honors in Cybersecurity) from K. J. Somaiya College of
+                Engineering.
                 <br />
                 <br />
-                  As a
-                  <b className="yellow"> Full-Stack </b>developer,  
-                  I enjoy tackling new challenges and continuously expanding my skillset.
-                  <br />
-                  <br />I am proficient in
-                    <b className="yellow"> Javascript, </b>
-                    as well as have knowledge in programming languages such as C, C++, Java, Python.
-                  <b className="yellow"></b>
-                  <br />
-                  <br />
-                  I have a passion for working
-                  with <b className="yellow">Node.js, MongoDB,</b> and
-                  <i>
-                    <b className="yellow">
-                      {" "}
-                      modern Javascript libraries and frameworks
-                    </b>
-                  </i>
-                  &nbsp; like
-                  <i>
-                    <b className="yellow"> React.js</b>
-                  </i>
-                  <br />
-                  <br />
-                  I am also interested in building new
-                  <i>
-                    <b className="yellow"> Web Technologies and Products, </b>
-                    as well as exploring areas related to
-                    <b className="yellow"> Machine Learning.</b>
-                  </i>
-                  <br />
-                  
+                I built an <b className="yellow">agentic RAG assistant</b> for
+                Mergermarket with <b className="yellow">MCP tool use</b>, LangGraph and
+                Langfuse, with an eval suite of 300+ test cases gating releases. I also
+                designed <b className="yellow">LLM-based ticket triage</b> that routes
+                5,000+ tickets a month across 10+ products, on an event-driven
+                Jira&nbsp;&rarr;&nbsp;SQS&nbsp;&rarr;&nbsp;Lambda pipeline.
+                <br />
+                <br />
+                I work mainly in
+                <b className="yellow"> Python, Java </b> and <b className="yellow">C++</b>,
+                with <i><b className="yellow">FastAPI, Spring Boot, Node.js, Kafka, Redis</b></i>
+                &nbsp;and <i><b className="yellow">AWS</b></i> on the backend.
+                <br />
+                <br />
+                Outside work, I build open-source tools around
+                <b className="yellow"> agents and LLM infrastructure</b>, like CorpGraph
+                and LLM Gateway.
+                <br />
+                
                 </p>
               </Col>
               <Col md={4} className="myAvtar">

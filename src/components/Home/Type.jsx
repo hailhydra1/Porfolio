@@ -6,9 +6,9 @@ const Type = () => {
         <Typewriter
           options={{
             strings: [
-              "Full Stack Developer",
-              "Effective Problem Solver",
-              "Machine Learning Enthusiast",
+              "Software Engineer - AI & Automation",
+              "LLM & Agentic Systems Builder",
+              "AWS Backend Engineer",
             ],
             autoStart: true,
             loop: true,
